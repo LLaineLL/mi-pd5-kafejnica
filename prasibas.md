@@ -142,4 +142,12 @@ Viena lapa `static/index.html`, ko atver adresē `http://127.0.0.1:5000/`.
 
 ## Precizējumi
 
-(Aizpilda students U1 solī pēc sarunas ar MI aģentu.)
+Ēdienkartē (gan GET /api/edieni, gan saskarnē) rāda tikai pieejamos ēdienus (pieejams = 1).
+
+Ja vienā pasūtījumā viens ēdiens norādīts vairākās rindās, tās apvieno vienā rindā, saskaitot daudzumu. Apvienotajam daudzumam arī jābūt 1–10.
+
+Pasūtījuma statuss mainās tikai uz priekšu un tikai par vienu soli: jauns → gatavo → gatavs → izsniegts. Citāda maiņa (atpakaļ vai pārlecot soli) → 400.
+
+Atstarpes ievadītā vārda sākumā un beigās noņem un tad saglabā vārdu. Rakstzīmju skaitu rēķina pēc lieko atstarpju noņemšanas.
+
+Ja kaut viena rinda pasūtījumā ir ievadīta kļūdaini, neko nesaglabā: ne pasūtījumu, ne tā rindas.
