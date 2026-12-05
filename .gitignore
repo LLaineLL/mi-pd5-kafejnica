@@ -1,37 +1,6 @@
-# Operētājsistēmas faili
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Redaktori / IDE
-.vscode/
-.idea/
-*.swp
-*~
-
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-dist/
-build/
-
-# Python
+# Datubāze tiek izveidota automātiski, to neglabā Git
+kafejnica.db
 __pycache__/
-*.py[cod]
 .venv/
-venv/
-
-# Vides mainīgie un noslēpumi
-.env
-.env.*
-!.env.example
-
-# Žurnāli un pagaidu faili
-*.log
-*.tmp
-.cache/
-
-# Claude Code lokālie iestatījumi
-.claude/settings.local.json
+*.pyc
+.DS_Store
