@@ -1,0 +1,166 @@
+/* Kafejnīcas „Pupiņa” lapas izskats */
+
+/* Platums ietver arī iekšējās atkāpes un rāmi, lai nekas neiziet ārpus malām */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #2b1d14;
+    background: #f7f1ea;
+}
+
+header {
+    background: #6f4e37;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.6rem;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 1.25rem;
+}
+
+h3 {
+    margin: 1rem 0 0.5rem;
+    font-size: 1.05rem;
+    color: #6f4e37;
+}
+
+/* Saturs centrā, ne platāks par 640 px */
+main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+section {
+    background: #fff;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Viens ēdiens ēdienkartē: nosaukums, cena un daudzuma lauks vienā rindā */
+.ediens {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.4rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.ediens:last-child {
+    border-bottom: none;
+}
+
+.ediens .nosaukums {
+    flex: 1;              /* aizņem visu brīvo vietu */
+    min-width: 0;         /* ļauj garam nosaukumam pārnesties jaunā rindā */
+    overflow-wrap: anywhere;
+}
+
+.ediens .cena {
+    white-space: nowrap;
+    color: #555;
+}
+
+.ediens input {
+    width: 4rem;
+    flex-shrink: 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+}
+
+input {
+    font: inherit;
+    padding: 0.4rem 0.5rem;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    max-width: 100%;
+}
+
+#klients {
+    width: 100%;
+}
+
+button {
+    font: inherit;
+    padding: 0.5rem 1.2rem;
+    border: none;
+    border-radius: 4px;
+    background: #6f4e37;
+    color: #fff;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5a3e2b;
+}
+
+button:disabled {
+    background: #a89386;
+    cursor: wait;
+}
+
+.kopa {
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+/* Lauks un poga vienā rindā; šaurā ekrānā poga pāriet zem lauka */
+.rinda-forma {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.rinda-forma input {
+    flex: 1;
+    min-width: 8rem;
+}
+
+.zinojums {
+    margin: 0.75rem 0 0;
+    min-height: 1.5em;
+}
+
+.zinojums.veiksme {
+    color: #1e7b34;
+    font-weight: 600;
+}
+
+/* Kļūdas teksts sarkanā krāsā */
+.kluda {
+    color: #c62828;
+    font-weight: 600;
+}
+
+.info {
+    color: #777;
+}
+
+/* Pasūtījuma statusa pārbaudes rezultāts */
+#statusa-rezultats {
+    margin-top: 0.75rem;
+}
+
+#statusa-rezultats ul {
+    padding-left: 1.2rem;
+    margin: 0.5rem 0;
+}
