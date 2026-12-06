@@ -151,3 +151,6 @@ Pasūtījuma statuss mainās tikai uz priekšu un tikai par vienu soli: jauns �
 Atstarpes ievadītā vārda sākumā un beigās noņem un tad saglabā vārdu. Rakstzīmju skaitu rēķina pēc lieko atstarpju noņemšanas.
 
 Ja kaut viena rinda pasūtījumā ir ievadīta kļūdaini, neko nesaglabā: ne pasūtījumu, ne tā rindas.
+
+# Precīzas izmaiņas
+Īpašniecei ir jauna prasība S1 (dizains): „Lapai jāizskatās pēc kafejnīcas: galvenā krāsa kafijas brūna #6f4e37, fons gaiši krēmīgs #faf6f1, pogām noapaļoti stūri un tumšāka krāsa, kad pele ir virs pogas. Šaurā ekrānā (līdz 600 px) daudzuma lauks ir zem ēdiena nosaukuma.”
